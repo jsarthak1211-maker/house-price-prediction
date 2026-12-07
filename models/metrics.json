@@ -1,0 +1,44 @@
+{
+  "best_model": "LinearRegression",
+  "best_r2": 0.8191965062559383,
+  "target_unit": "\u20b9 Lakh",
+  "random_state": 42,
+  "rows_after_cleaning": 500,
+  "locations": [
+    "HSR Layout",
+    "Indiranagar",
+    "Jayanagar",
+    "Koramangala",
+    "Whitefield"
+  ],
+  "price_range_lakh": [
+    30.0,
+    180.0
+  ],
+  "model_metrics": {
+    "LinearRegression": {
+      "mae": 12.481850767120298,
+      "mse": 252.56687235644634,
+      "rmse": 15.892352637556415,
+      "r2": 0.8191965062559383
+    },
+    "Ridge": {
+      "mae": 12.512781670890192,
+      "mse": 252.63532480737715,
+      "rmse": 15.894506120272412,
+      "r2": 0.8191475036208414
+    },
+    "RandomForestRegressor": {
+      "mae": 13.309860082919531,
+      "mse": 315.9244105430625,
+      "rmse": 17.774262587884273,
+      "r2": 0.7738411350139163
+    },
+    "GradientBoostingRegressor": {
+      "mae": 13.096931707661783,
+      "mse": 291.4423342806844,
+      "rmse": 17.071682233473197,
+      "r2": 0.7913669683943902
+    }
+  }
+}
