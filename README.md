@@ -1,5 +1,7 @@
 # House Price Prediction App
 
+[Open the live Streamlit app](https://house-price-prediction-b7wszrtmgkhv6dv74aflti.streamlit.app/)
+
 > ⚠️ **Synthetic demo data.** This project trains on generated data
 > with a realistic noise model (≈18%). The reported R² reflects
 > synthetic-data performance, not real-market accuracy. On real
